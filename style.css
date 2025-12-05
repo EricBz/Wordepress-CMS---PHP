@@ -1,0 +1,38 @@
+/*
+Theme Name: Eric Nahuel Benitez Theme
+Description: Tema demostración para tutorial de cómo hacer un tema WordPress
+*/
+
+
+/* Estilos para el contenedor de fondo */
+.hero-background {
+    /* Reemplaza la URL con la URL completa de tu imagen subida a Medios */
+    background-image: url("http://localhost/sitio-wordpress/wp-content/uploads/2025/11/citysingapore.jpg");
+    
+    /* Muestra la imagen completa, cubriendo el área sin comprimirse */
+    background-size: cover; 
+    
+    /* Centra la imagen */
+    background-position: center; 
+    
+    /* Evita que la imagen se repita */
+    background-repeat: no-repeat;
+    
+    /* Asegura que el fondo ocupe al menos la altura visible */
+    min-height: 80vh; 
+}
+
+/* Estilos para el contenedor del formulario usando el ID */
+#form-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo blanco semi-transparente */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+
+
+
+
+
